@@ -1,0 +1,89 @@
+/* ====== 简易个人主页样式，想改配色只需要改下面这几个变量 ====== */
+:root {
+  --bg: #faf8f5;        /* 页面背景 */
+  --ink: #1f2328;       /* 主文字颜色 */
+  --muted: #6b7280;     /* 次要文字颜色 */
+  --accent: #0969da;    /* 链接/按钮颜色 */
+  --border: #e5e0d8;    /* 边框颜色 */
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+    "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  padding: 24px;
+}
+
+.card {
+  max-width: 560px;
+  width: 100%;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 56px 40px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+}
+
+.avatar {
+  width: 88px;
+  height: 88px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: #fff;
+  font-size: 36px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+h1 { font-size: 28px; letter-spacing: 0.5px; }
+
+.tagline { margin-top: 10px; color: var(--muted); font-size: 15px; }
+
+.about {
+  margin-top: 18px;
+  line-height: 1.9;
+  font-size: 15px;
+  color: #374151;
+}
+
+.links {
+  margin-top: 28px;
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.links a {
+  display: inline-block;
+  padding: 9px 22px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  text-decoration: none;
+  color: var(--accent);
+  font-size: 14px;
+  transition: all 0.15s ease;
+}
+
+.links a:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+footer { margin-top: 36px; font-size: 12.5px; color: #9ca3af; }
+
+@media (max-width: 480px) {
+  .card { padding: 40px 24px; }
+}
